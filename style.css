@@ -1,11 +1,11 @@
 :root {
-  --paper: #f3f6f8;
-  --grid: #d6e0e8;
-  --ink: #14213d;
-  --muted: #4a5a73;
+  --paper: #ffffff;
+  --grid: #000000;
+  --ink: #1a294b;
+  --muted: #435777;
   --accent: #3e5ab3dc;
-  --panel: #14213d;
-  --panel-text: #eef2f7;
+  --panel: #112142;
+  --panel-text: #ffffff;
 }
 
 * { box-sizing: border-box; }
